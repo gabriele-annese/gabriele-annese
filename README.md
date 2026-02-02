@@ -6,10 +6,6 @@
 
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabriele-annese&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views"/>
-</p>
-
 ---
 
 ## 🎯 About Me
