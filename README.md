@@ -1,24 +1,22 @@
 <div align="center">
 
-# 👋 Hi, I'm Gabriele Annese
+# Hi, I'm Gabriele Annese
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7F7&center=true&vCenter=true&width=435&lines=Backend+Developer;Malware+Analyst;Offensive+Security+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7F7&center=true&vCenter=true&width=435&lines=Backend+Developer;Aspiring+Cloud+Red+Teamer;DevOps" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 🎯 About Me
+## About Me
 
 ```yaml
 name: Gabriele Annese
-role: Backend Developer
-passion: Cybersecurity & Malware Development/Analysis
+role: DevOps - Aspiring Cloud Red Teamer
+passion: Cybersecurity - Malware Development - Red Teamer - Football 
 focus: 
-  - Offensive Security Tools
-  - Low-level Programming
-  - Malware Development & Analysis
-languages: [C, C#, Go, Rust, VB.NET, .NET]
+  - Offensive Cloud & Security Tools
+languages: [C, C#, Go, Rust, VB.NET]
 blog: https://www.malware-ops.com/
 ```
 
@@ -32,22 +30,21 @@ blog: https://www.malware-ops.com/
 <table align="center">
   <tr>
     <td align="center" width="200">
-      <img src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/64/000000/external-malware-internet-security-flaticons-lineal-color-flat-icons.png" width="48"/>
-      <br><b>Malware Analysis</b>
-      <br><sub>Reverse Engineering & Analysis</sub>
+      <br><b>Aspiring Cloud Red Teamer</b>
+      <br><sub>Cloud Attack Paths · IAM Abuse · Currently Studying</sub>
     </td>
     <td align="center" width="200">
-      <img src="https://img.icons8.com/color/48/000000/security-checked.png" width="48"/>
-      <br><b>Cybersecurity</b>
-      <br><sub>Offensive & Defensive</sub>
+      <br><b>DevOps Engineer</b>
+      <br><sub>CI/CD · Containers · Infrastructure as Code</sub>
     </td>
     <td align="center" width="200">
-      <img src="https://img.icons8.com/external-flaticons-flat-flat-icons/64/000000/external-pentesting-no-code-flaticons-flat-flat-icons.png" width="48"/>
-      <br><b>Pentesting</b>
-      <br><sub>Security Tools Development</sub>
+      <br><b>Malware Development</b>
+      <br><sub>Offensive Tooling · Evasion Research</sub>
     </td>
   </tr>
 </table>
+
+
 
 ---
 
@@ -62,39 +59,6 @@ blog: https://www.malware-ops.com/
   </p>
   <p><i>Advanced malware development techniques and offensive security tools</i></p>
 </div>
-
----
-<div align="center">
-  <h2>⚡ Tech Stack</h2>
-  <h3>💻 Programming Languages</h3>
-</div>
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=c" alt="C" width="65" height="65"/>
-  <img src="https://raw.githubusercontent.com/detain/svg-logos/master/svg/dotnet.svg" alt="VB.NET" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=go" alt="Go" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="65" height="65"/>
-</p>
-<div align="center">
-  <h3>🛠️ DevOps & Cloud</h3>
-</div>
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=azure" alt="Azure" width="65" height="65"/>
-  <img src="https://iconduck.com/icons/243539/azure-devops/download/png/256x256.png" alt="Azure DevOps" width="65" height="65"/>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" width="65" height="65"/>
-</p>
-<div align="center">
-  <h3>🗄️ Databases & Tools</h3>
-</div>
-<p align="center">
-  <img src="https://img.icons8.com/color/96/000000/microsoft-sql-server.png" alt="MSSQL" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="65" height="65"/>
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="65" height="65"/>
-  <img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux" width="65" height="65"/>
-</p>
 
 ---
 
